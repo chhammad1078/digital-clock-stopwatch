@@ -1,0 +1,123 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    padding:30px;
+}
+
+.container{
+    width:100%;
+    max-width:700px;
+}
+
+.card{
+    background:#ffffff;
+    border-radius:15px;
+    padding:30px;
+    margin-bottom:15px;
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.card h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#0f120c;
+    font-size:30px;
+}
+
+#clock,
+#stopwatch{
+    text-align:center;
+    font-size:45px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:2px;
+    letter-spacing:2px;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+button{
+    padding:12px 22px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    color:white;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-3px);
+}
+
+#startBtn{
+    background:#16a34a;
+}
+
+#stopBtn{
+    background:#dc2626;
+}
+
+#resetBtn{
+    background:#f59e0b;
+}
+
+#getTimeBtn{
+    background:#2563eb;
+}
+
+#clearBtn{
+    background:#6b7280;
+}
+
+#history{
+    margin-top:20px;
+    border-top:2px solid #ddd;
+    padding-top:15px;
+
+    max-height:200px;      
+    overflow-y:auto;       
+    overflow-x:hidden;
+
+    padding-right:8px;
+}
+.history-item{
+    background:#f8fafc;
+    padding:10px;
+    margin-bottom:10px;
+    border-left:5px solid #2563eb;
+    border-radius:5px;
+    color:#1e293b;
+    font-weight:500;
+}
+
+@media(max-width:600px){
+
+    #clock,
+    #stopwatch{
+        font-size:32px;
+    }
+
+    button{
+        width:100%;
+    }
+}
